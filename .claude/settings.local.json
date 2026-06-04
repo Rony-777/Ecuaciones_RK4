@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m pip list)",
+      "Bash(python3 -m pip --version)",
+      "Bash(timeout 8 python3 -c \"import urllib.request; urllib.request.urlopen\\('https://pypi.org', timeout=5\\); print\\('internet OK'\\)\")",
+      "Bash(python3 -m venv --help)",
+      "Bash(python3 -m ensurepip --version)",
+      "Bash(python3 -m venv .venv)",
+      "Bash(.venv/bin/python -m pip install --upgrade pip --quiet)",
+      "Bash(.venv/bin/python -m pip install streamlit numpy pandas plotly openpyxl)",
+      "Bash(pip3 list *)",
+      "Bash(/home/rony/Proyectos/ecuaciones/.venv/bin/pip list *)",
+      "Bash(/home/rony/Proyectos/ecuaciones/.venv/bin/python --version)",
+      "Bash(.venv/bin/python -c \"import ast; ast.parse\\(open\\('app.py'\\).read\\(\\)\\); print\\('app.py: sintaxis OK'\\)\")",
+      "Bash(timeout 25 .venv/bin/streamlit run app.py --server.headless true --server.port 8765)",
+      "Read(//tmp/**)",
+      "Bash(curl -s -o /dev/null -w \"status=%{http_code}\\\\n\" http://localhost:8765/)",
+      "Bash(curl -s -o /dev/null -w \"health=%{http_code}\\\\n\" http://localhost:8765/_stcore/health)",
+      "Bash(python *)"
+    ]
+  }
+}

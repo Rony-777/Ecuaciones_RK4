@@ -1,0 +1,17 @@
+circuitos LRC
+
+El programa: tomar el método numérico de Runge-kutta de cuarto orden para ED de segundo orden o sistemas de ecuaciones diferenciales lineales.
+
+Poner el sistema en Excel para planear las pruebas de escritorio 
+
+La implementación del método númerico es lo que vale mas
+
+Debe tener gráficas de la solución y de la derivada
+Debe mostrar errores porcentuales (qué tanto se está desviando)
+
+Debe ser intuitivo y no debe ser de un solo uso
+Deben tener pruebas de ingreso por teclado (el usuario debe ingresar los datos)
+
+Debe tener interfaz grafica
+
+que sea en la web
